@@ -8,11 +8,11 @@ It ingests heterogeneous EMR data (CSV and JSON), standardizes the schema, appli
 - Ingests claims data from multiple EMR formats (CSV and JSON).
 - Normalizes records into a unified schema.
 - Applies eligibility rules for claim resubmission:
-1. Claim status is denied.
-2. patient_id is not null.
-3. Claim was submitted more than 7 days ago (reference date: 2025-07-30).
-4. Denial reason is retryable (Missing modifier, Incorrect NPI, Prior auth required)
-or inferred as retryable using a heuristic/mock classifier.
+    1. Claim status is denied.
+    2. patient_id is not null.
+    3. Claim was submitted more than 7 days ago (reference date: 2025-07-30).
+    4. Denial reason is retryable (Missing modifier, Incorrect NPI, Prior auth required)
+    or inferred as retryable using a heuristic/mock classifier.
 
 - Saves results into structured output files:
     - ✅ resubmission_candidates.json → eligible claims
@@ -83,7 +83,7 @@ python claim_pipeline.py
 ```
 
 ## 🛠️ Future Improvements
-    - Add a FastAPI endpoint for uploading datasets and retrieving candidates.
-    - Integrate an LLM classifier for ambiguous denial reasons.
-    - Orchestrate with Dagster/Prefect.
-    - Add visualization of metrics.
+- Add a FastAPI endpoint for uploading datasets and retrieving candidates.
+- Integrate an LLM classifier for ambiguous denial reasons.
+- Orchestrate with Dagster/Prefect.
+- Add visualization of metrics.
