@@ -1,0 +1,22 @@
+[
+  {
+    "claim_id": "A125",
+    "exclude_reason": "Missing patient ID"
+  },
+  {
+    "claim_id": "A126",
+    "exclude_reason": "Not denied"
+  },
+  {
+    "claim_id": "B987",
+    "exclude_reason": "Known non-retryable denial"
+  },
+  {
+    "claim_id": "B989",
+    "exclude_reason": "Not denied"
+  },
+  {
+    "claim_id": "B990",
+    "exclude_reason": "Missing patient ID"
+  }
+]

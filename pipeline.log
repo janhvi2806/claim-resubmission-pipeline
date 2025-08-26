@@ -1,0 +1,4 @@
+2025-08-26 22:35:44,403 INFO:Total claims processed: 9
+2025-08-26 22:35:44,404 INFO:Claims from each source: {'alpha': 5, 'beta': 4}
+2025-08-26 22:35:44,404 INFO:Flagged for resubmission: 4
+2025-08-26 22:35:44,404 INFO:Excluded: 5
